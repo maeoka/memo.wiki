@@ -7,3 +7,6 @@
 * UI Bootstrap
  * http://whiskers.nukos.kitchen/2015/07/06/angularjs-ui-bootstrap.html
 * angular material
+
+# ルーター
+* ui.router
